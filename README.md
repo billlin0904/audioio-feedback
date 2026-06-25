@@ -1,2 +1,2 @@
 # audioio-feedback
-Feedback and issue tracking for audioio.com
+This repository is used to collect bug reports, feature requests, and feedback for Audioio.com.
